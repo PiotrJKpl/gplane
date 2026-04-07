@@ -1,0 +1,13 @@
+services:
+  gplane-app:
+    build: .
+    ports:
+      - "5001:5000"
+    volumes:
+      - flight-data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
+
+volumes:
+  flight-data:
