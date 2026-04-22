@@ -123,6 +123,56 @@ MILITARY_FILTERS = {
         "color": "#fffac8",             # beige
         "label": "Ukrainian Military",
     },
+    "Saudi Arabia": {
+        "prefixes": ["SVA", "RSAF", "HZ"],
+        "color": "#2e7d32",             # dark green
+        "label": "Saudi Military",
+    },
+    "United Arab Emirates": {
+        "prefixes": ["UAF", "UAEAF"],
+        "color": "#c62828",             # dark red
+        "label": "UAE Military",
+    },
+    "Egypt": {
+        "prefixes": ["EGF", "EGAF"],
+        "color": "#ff8f00",             # amber
+        "label": "Egyptian Military",
+    },
+    "Iran": {
+        "prefixes": ["IRI", "IRIAF"],
+        "color": "#4e342e",             # dark brown
+        "label": "Iranian Military",
+    },
+    "Iraq": {
+        "prefixes": ["YI", "IQAF"],
+        "color": "#bf360c",             # deep orange
+        "label": "Iraqi Military",
+    },
+    "Jordan": {
+        "prefixes": ["RJA", "RJAF"],
+        "color": "#1b5e20",             # forest green
+        "label": "Jordanian Military",
+    },
+    "Qatar": {
+        "prefixes": ["QAF", "QQAF"],
+        "color": "#6a1b9a",             # deep purple
+        "label": "Qatari Military",
+    },
+    "Oman": {
+        "prefixes": ["OMN", "RAFO"],
+        "color": "#00695c",             # dark teal
+        "label": "Omani Military",
+    },
+    "Kuwait": {
+        "prefixes": ["KAC", "KAF"],
+        "color": "#0277bd",             # light blue
+        "label": "Kuwaiti Military",
+    },
+    "Bahrain": {
+        "prefixes": ["BAH", "RBAF"],
+        "color": "#ad1457",             # dark pink
+        "label": "Bahraini Military",
+    },
 }
 
 # Aircraft type hints (best-effort mapping from callsign prefix)
@@ -137,6 +187,15 @@ AIRCRAFT_TYPE_HINTS = {
     "RRR": "RAF Transport", "ASCOT": "RAF VIP/Transport",
     "FAF": "Military (FR)", "GAF": "Military (DE)",
     "IAM": "Military (IT)", "NATO": "NATO AWACS/Transport",
+    "SVA": "Military (SA)", "RSAF": "F-15/Typhoon (SA)", "HZ": "Military (SA)",
+    "UAF": "Military (UAE)", "UAEAF": "F-16/Mirage (UAE)",
+    "EGF": "Military (EG)", "EGAF": "F-16/Rafale (EG)",
+    "IRI": "Military (IR)", "IRIAF": "F-14/Su-24 (IR)",
+    "YI": "Military (IQ)", "IQAF": "F-16 (IQ)",
+    "RJA": "Military (JO)", "RJAF": "F-16 (JO)",
+    "QAF": "Military (QA)", "QQAF": "Rafale/Typhoon (QA)",
+    "OMN": "Military (OM)", "RAFO": "Typhoon/F-16 (OM)",
+    "KAC": "Military (KW)", "BAH": "Military (BH)", "RBAF": "F-16 (BH)",
 }
 
 
